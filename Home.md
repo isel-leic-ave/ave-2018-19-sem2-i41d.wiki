@@ -2,5 +2,5 @@
 
 * [Sumários](Sumários)
 * [Avaliação](Avaliação)
-* [Bibliografia](Bibliografia)
+* [Bibliografia e Ferramentas](Bibliografia)
 * [TPC](TPC)
