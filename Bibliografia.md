@@ -14,3 +14,6 @@ Instalar Visual Studio 2017 em **INGLÊS**
 
 * [ISEL MSDNAA](https://eid.isel.pt/pInst/eISEL/LoginMSDNAA.php)
 * [Microsoft_Azure_Education](https://azureforeducation.microsoft.com/devtools)
+
+
+* [Script de configuração da consola](vsEnv.bat)
