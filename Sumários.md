@@ -27,6 +27,7 @@ _18-02-2019_
   { }}`
 * Utilização do compilador de C# de linha de comando (`csc`)
 * 2 tipos de módulos em .NET: `.exe` (por omissão) e `.dll` (`csc /t:library`)
+* Configuração do ambiente consola `VsDevCmd.bat`
 
 ## <a name="aula-01">Aula 02</a>
 _21-02-2019_
