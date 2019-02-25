@@ -1,6 +1,8 @@
 **Aulas**:
 * _18-02-2019_ - [Aula 01 - Apresentação](#aula-01)
 * _21-02-2019_ - [Aula 02 - Unmanaged, ligação estática](#aula-02)
+* _21-02-2019_ - [Aula 03 - Managed, ligação dinâmica](#aula-03)
+* _25-02-2019_ - [Aula 04 - Tipos em _runtime_ (Cap 4.1 Essential .Net)](#aula-04)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -81,3 +83,31 @@ _21-02-2019_
 * Tabela de argumentos e variáveis locais.
 * Operadores `st...` e `ld...`;
 * `call`, `callvirt` e `newobj`
+
+## <a name="aula-04">Aula 04 - Tipos em _runtime_ (Cap 4.1 Essential .Net)</a>
+_25-02-2019_
+
+* Resolução do TPC
+* Categorias de Tipos: tipos valor e tipos referência;
+* Valores vs Objectos;
+* Tipo `Type` como representante de um tipo -- Tipo `Class` representante de um tipo em Java.
+* método `GetType()` de `Object`.
+* O resultado do `GetType()` para o mesmo tipo, retorna sempre a referência para o mesmo **representante** desse tipo -- a mesma instância de `Type`.
+* A VM mantém apenas um representante (instância de `Type`) para cada tipo carregado.
+* Consulta da propriedade `BaseType`
+* Tipos valor estendem de `System.ValueType`
+* Tipos valor não podem ser derivados.
+* Teste de **igualdade** de tipos com base em `GetType`.
+* `GetType()` e comparação de identidade com `typeof`
+* `GetType()` vs `typeof`
+* Propriedade `.class` do Java  -- operador `typeof(…)` do C#
+
+
+## <a name="aula-04">Aula 04 - Tipos em _runtime_ (Cap 4.1 Essential .Net)</a>
+_28-02-2019_
+
+* _Layout_ dos objectos;
+* Cabeçalho: `sync#` e `htype` (_Type Handle_)
+* Estrutura com informação de tipo -- `COREINFO_CLASS_STRUCT`
+* Implementação de uma função utilitária `IsInstanceOf(object target, Type  t)`;
+* Implementação de uma função utilitária `IsCompatible(object target, Type  t)`;

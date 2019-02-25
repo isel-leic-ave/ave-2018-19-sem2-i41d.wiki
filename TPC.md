@@ -18,14 +18,16 @@
 19, 58, 29, 88, 44, 22, 11, 34, 17, 52, 26, 13, 40, 20, 10, 5, 16, 8, 4, 2, 1,
 ```
 
-* Implemente no ficheiro `Program.cs` a class `App` definida em C# equivalente à definição IL de `App.il`.
+* Implemente no ficheiro `Program.cs` a class `App` definida em C# equivalente à
+  definição IL de `App.il`.
 * Referência a algumas instruções IL usadas em `App.il`:
   * `bne.un.s` -- [bne_un_s](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes.bne_un_s)
   * `brtrue.s` -- [brtrue.s](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes.brtrue_s)
 
 ## <a name="tpc-03">TPC 03</a> ##
 
-* .........
+Alterar a implementação de `PrintHierarchy` para que escreva toda a hierarquia
+até ao tipo raíz `Object`.
 
 ## <a name="tpc-04">TPC 04</a> ##
 
