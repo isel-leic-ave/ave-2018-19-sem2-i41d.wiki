@@ -2,7 +2,9 @@
 * _18-02-2019_ - [Aula 01 - Apresentação](#aula-01)
 * _21-02-2019_ - [Aula 02 - Unmanaged, ligação estática](#aula-02)
 * _21-02-2019_ - [Aula 03 - Managed, ligação dinâmica](#aula-03)
-* _25-02-2019_ - [Aula 04 - Tipos em _runtime_ (Cap 4.1 Essential .Net)](#aula-04)
+* _25-02-2019_ - [Aula 04 - Tipos em _runtime_ (Cap 4.1)](#aula-04)
+* _28-02-2019_ - [Aula 05 - Programming with Metadata (Cap 4.2)](#aula-05)
+* _28-02-2019_ - [Aula 06 - Propriedades (Cap 4.3 Special Methods)](#aula-06)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -84,7 +86,7 @@ _21-02-2019_
 * Operadores `st...` e `ld...`;
 * `call`, `callvirt` e `newobj`
 
-## <a name="aula-04">Aula 04 - Tipos em _runtime_ (Cap 4.1 Essential .Net)</a>
+## <a name="aula-04">Aula 04 - Tipos em _runtime_ (Cap 4.1)</a>
 _25-02-2019_
 
 * Resolução do TPC
@@ -102,12 +104,33 @@ _25-02-2019_
 * `GetType()` vs `typeof`
 * Propriedade `.class` do Java  -- operador `typeof(…)` do C#
 
+## <a name="aula-05">Aula 05 - Programming with Metadata (Cap 4.2)</a>
 
-## <a name="aula-04">Aula 04 - Tipos em _runtime_ (Cap 4.1 Essential .Net)</a>
+* Resolução do TPC02
+* Método `GetInterfaces()` de `Type`.
+* **Reflexão** -- `System.Reflection` (.Net) `<=>` `java.lang.reflect` (Java)
+* **Reflexão** -- API _object oriented_ sobre a _metadata_
+* **Reflexão** -- segue as regras que caracterizam um _sistema de tipos_ (**CTS** em .net)
+* API de Reflexão do .net (`System.Reflection` Namespace): `Type`, `FieldInfo`, `MethodInfo`, `ConstructorInfo`,  `PropertyInfo`, `EventInfo`e classe abstracta `MemberInfo` que é tipo base dos anteriores
+* Correspondência com os tipos do `java.lang.reflect`: `Class`, `Member`, `Method` e `Field`.
+* Tipo `Assembly` como representante da informação de um componente em .Net;
+* `Assembly::LoadFrom(String path)` -- Carregamento programático de assemblies de um `path`
+* `Assembly::GetTypes()` -- tipos constituintes de um Assembly;
+* Informação de um tipo: `BaseType`, `GetInterfaces()`;
+* `GetMembers()` e `GetMember(String)`, `GetFields()` e `GetField(String)`;
+* `ParameterInfo` e propriedade `ParameterType`.
+
+## <a name="aula-06">Aula 06 - Propriedades (Cap 4.3 Special Methods)</a>
+
+* Definição de propriedades -- resultado da compilação e metadata.
+* **Auto-Implemented Properties**
+* API de Reflexão sobre propriedades
+* Especificação de um `Logger` para _print_ do estado de um objecto (valor das propriedades de instância);
+  * validar com os tipos `Student`, `Point` e `Account`.
+
+## <a name="aula-YYY">Aula YYY - Tipos em _runtime_ (Cap 4.1 Essential .Net)</a>
 _28-02-2019_
 
 * _Layout_ dos objectos;
 * Cabeçalho: `sync#` e `htype` (_Type Handle_)
 * Estrutura com informação de tipo -- `COREINFO_CLASS_STRUCT`
-* Implementação de uma função utilitária `IsInstanceOf(object target, Type  t)`;
-* Implementação de uma função utilitária `IsCompatible(object target, Type  t)`;
