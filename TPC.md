@@ -31,11 +31,31 @@ até ao tipo raíz `Object`.
 
 ## <a name="tpc-04">TPC 04</a> ##
 
-* .........
+Realizar em Java a implementação equivalente ao programa [App01-hierarchy.cs](https://github.com/isel-leic-ave/ave-2018-19-sem2-i41d/blob/master/aula05-reflection/App01-hierarchy.cs)
+
+Ignore a definição de `struct` que não tem tradução para Java.
 
 ## <a name="tpc-05">TPC 05</a> ##
 
-.........
+Implemente a classe `Logger` com o método estático `Log(object)` para _print_ do
+estado de um objecto (valor das propriedades de instância). As seguintes utilizações:
+
+```cs
+Point p = new Point(7, 9);
+Student s = new Student(154134, "Ze Manel", 5243, "ze");
+Account a = new Account(1024);
+Logger.log(p);
+Logger.log(s);
+Logger.log(a);
+```
+
+devem produzir:
+
+```
+Point: X=7, Y=9,
+Student: Nr=154134, Name=Ze Manel, Group=5243, GithubId=ze,
+Account: Balance=1024,
+```
 
 ## <a name="tpc-06">TPC 06</a> ##
 
