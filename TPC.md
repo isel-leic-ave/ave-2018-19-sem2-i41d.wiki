@@ -57,9 +57,13 @@ Student: Nr=154134, Name=Ze Manel, Group=5243, GithubId=ze,
 Account: Balance=1024,
 ```
 
-## <a name="tpc-06">TPC 06</a> ##
+## <a name="tpc-06">TPC 06 -- _custom attributes_</a> ##
 
-.........
+1. Analise a forma como é feita a verificação de compatibilidade entre o
+   parâmetro do construtor de `LayoutAttribute` e o tipo `IFormatter`.
+2. Implemente o método `Format(object val)` de `LayoutAttribute` que usa uma
+   instância de `klass` (parâmetro do construtor de `LayoutAttribute`) para
+   formatar o valor `val`.
 
 ## <a name="tpc-07">TPC 07</a> ##
 

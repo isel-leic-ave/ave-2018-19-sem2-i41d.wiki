@@ -5,6 +5,8 @@
 * _25-02-2019_ - [Aula 04 - Tipos em _runtime_ (Cap 4.1)](#aula-04)
 * _28-02-2019_ - [Aula 05 - Programming with Metadata (Cap 4.2)](#aula-05)
 * _28-02-2019_ - [Aula 06 - Propriedades (Cap 4.3 Special Methods)](#aula-06)
+* _07-02-2019_ - [Aula 07 - Metadata and Extensibility (Cap 4.4)](#aula-07)
+* _07-02-2019_ - [Aula 08 - Metadata and Extensibility (Cap 4.4)](#aula-08)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -128,8 +130,40 @@ _25-02-2019_
 * Especificação de um `Logger` para _print_ do estado de um objecto (valor das propriedades de instância);
   * validar com os tipos `Student`, `Point` e `Account`.
 
+## <a name="aula-07">Aula 07 - Metadata and Extensibility (Cap 4.4)</a>
+
+* Resolução dos TPCS:
+  * Realizar em Java a implementação equivalente ao programa
+    [App01-hierarchy.cs](https://github.com/isel-leic-ave/ave-2018-19-sem2-i41d/blob/master/aula05-reflection/App01-hierarchy.cs)
+  * Implemente a classe `Logger` com o método estático `Log(object)` para
+    _print_ do valor das propriedades de instância.
+* `BindingFlags`: `Public`, `NonPublic`, `Instance`, `Static`
+* `MethodInfo`: `GetParameters()` e `ParameterInfo`
+* Chamada a métodos via reflexão através do `Invoke(object, object[])`
+
+***
+* **Custom attributes**
+* Papel dos _custom attributes_ como forma de expressão de intenções.
+* Definição de novos atributos:
+    * Parâmetros de atributos com e sem nome;
+    * Persistência dos *custom attributes* na metadata.
+* `AttributeUsageAttribute` => restrição sobre o `target` e `AllowMultiple`
+* Comparação entre *custom attibutes* e anotações Java
+* Inspecção de _custom attributes_ em tempo de execução
+* `IsDefined()` e `GetCustomAttributes()`
+
+## <a name="aula-08">Aula 08 - Metadata and Extensibility (Cap 4.4)</a>
+
+* Extensão da API de `Logger` com _custom attributes_:
+  * `IgnoreAttribute` -- para escluir uma propriedade do método `Log()`
+  * `LayoutAttribute` -- para customização da apresentação de valor de uma propriedade.
+* v1 -- passagem de uma `string` com o template de formatação do valor.
+* v2 -- passagem de `Type` a `LayoutAttribute` com a estratégia de formatação -- `IFormat`.
+* Criação de instância via reflexão `Activator.CreateInstance(Type)`
+
+
 ## <a name="aula-YYY">Aula YYY - Tipos em _runtime_ (Cap 4.1 Essential .Net)</a>
-_28-02-2019_
+
 
 * _Layout_ dos objectos;
 * Cabeçalho: `sync#` e `htype` (_Type Handle_)
