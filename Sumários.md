@@ -159,6 +159,8 @@ _25-02-2019_
   * `LayoutAttribute` -- para customização da apresentação de valor de uma propriedade.
 * v1 -- passagem de uma `string` com o template de formatação do valor.
 * v2 -- passagem de `Type` a `LayoutAttribute` com a estratégia de formatação -- `IFormat`.
+* Reflexão: verificação de compatibilidade entre tipos (Cap 4.3 Essential .Net):
+   * `IsSubclassOf` e `IsAssignableFrom`
 * Criação de instância via reflexão `Activator.CreateInstance(Type)`
 
 
