@@ -155,7 +155,7 @@ _25-02-2019_
 ## <a name="aula-08">Aula 08 - Metadata and Extensibility (Cap 4.4)</a>
 
 * Extensão da API de `Logger` com _custom attributes_:
-  * `IgnoreAttribute` -- para escluir uma propriedade do método `Log()`
+  * `IgnoreAttribute` -- para excluir uma propriedade do método `Log()`
   * `LayoutAttribute` -- para customização da apresentação de valor de uma propriedade.
 * v1 -- passagem de uma `string` com o template de formatação do valor.
 * v2 -- passagem de `Type` a `LayoutAttribute` com a estratégia de formatação -- `IFormat`.
