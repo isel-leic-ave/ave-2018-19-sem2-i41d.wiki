@@ -5,8 +5,9 @@
 * _25-02-2019_ - [Aula 04 - Tipos em _runtime_ (Cap 4.1)](#aula-04)
 * _28-02-2019_ - [Aula 05 - Programming with Metadata (Cap 4.2)](#aula-05)
 * _28-02-2019_ - [Aula 06 - Propriedades (Cap 4.3 Special Methods)](#aula-06)
-* _07-02-2019_ - [Aula 07 - Metadata and Extensibility (Cap 4.4)](#aula-07)
-* _07-02-2019_ - [Aula 08 - Metadata and Extensibility (Cap 4.4)](#aula-08)
+* _07-03-2019_ - [Aula 07 - Metadata and Extensibility (Cap 4.4)](#aula-07)
+* _07-03-2019_ - [Aula 08 - Metadata and Extensibility (Cap 4.4)](#aula-08)
+* _11-03-2019_ - [Aula 10 - Reflexão Arrays](#aula-10)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -162,6 +163,19 @@ _25-02-2019_
 * Reflexão: verificação de compatibilidade entre tipos (Cap 4.3 Essential .Net):
    * `IsSubclassOf` e `IsAssignableFrom`
 * Criação de instância via reflexão `Activator.CreateInstance(Type)`
+
+
+## <a name="aula-10">Aula 10 - Reflexão Arrays</a>
+
+* Resolução do TPC
+* !!!! Alerta aos "custos" da API Reflexão
+* !!!!!Alerta para a repetição na obtenção do _custom attribute_ na chamada do método `Format()`!!!!
+* **Passar a obtenção do _custom attribute_ no construtor**
+
+***
+
+* Suporte do `Logger` para _Arrays_
+* API de Reflexão para Arrays: `Type::IsArray`,  `Type::GetElementType()`, `Array::GetValue`
 
 
 ## <a name="aula-YYY">Aula YYY - Tipos em _runtime_ (Cap 4.1 Essential .Net)</a>
