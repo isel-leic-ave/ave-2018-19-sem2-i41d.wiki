@@ -65,9 +65,10 @@ Account: Balance=1024,
    instância de `klass` (parâmetro do construtor de `LayoutAttribute`) para
    formatar o valor `val`.
 
-## <a name="tpc-07">TPC 07</a> ##
+## <a name="tpc-07">TPC 07 -- Logger suporte para Arrays</a> ##
 
-.........
+Completar a implementação de `Log()` de `Logger` para que apresente
+o conteúdo dos seus elementos.
 
 
 ## <a name="tpc-08">TPC 08</a> ##
