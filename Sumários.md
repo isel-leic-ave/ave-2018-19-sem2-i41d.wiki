@@ -10,7 +10,7 @@
 * _11-03-2019_ - [Aula 10 - Reflexão Arrays](#aula-10)
 * _14-03-2019_ - Aula 11 - Laboratório - dúvidas do Trabalho 1
 * _14-03-2019_ - Aula 12 - Laboratório - dúvidas do Trabalho 1
-* _18-03-2019_ - [Aula 13 - Tipos Valor vs Referência]
+* _18-03-2019_ - [Aula 13 - Tipos Valor vs Referência](#aula-13)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
