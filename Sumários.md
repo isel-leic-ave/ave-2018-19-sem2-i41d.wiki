@@ -10,7 +10,7 @@
 * _11-03-2019_ - [Aula 10 - Reflexão Arrays](#aula-10)
 * _14-03-2019_ - Aula 11 - Laboratório - dúvidas do Trabalho 1
 * _14-03-2019_ - Aula 12 - Laboratório - dúvidas do Trabalho 1
-
+* _18-03-2019_ - [Aula 13 - Tipos Valor vs Referência]
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -179,6 +179,21 @@ _25-02-2019_
 
 * Suporte do `Logger` para _Arrays_
 * API de Reflexão para Arrays: `Type::IsArray`,  `Type::GetElementType()`, `Array::GetValue`
+
+## <a name="aula-13">Aula 13 - Tipos Valor vs Referência</a>
+
+* **Tipos referência** são instanciados com o operador Csharp `new` => IL `newobj`
+* Detalhe da instrução `newobj` - responsabilidade na **instanciação**: 
+    1. alocação em memória do espaço necessário para alojar o objecto.
+    2. inicialização do _header_ e inicialização do restante espaço a zero
+    3. chamada ao construtor
+* **Tipos Valor** **NÃO são instanciados**, mas apenas **inicializados**:
+   * Chamada ao construtor sem parâmetros de um tipo valor gera um `initobj` (inicializa os campos a 0/null)
+* Instrução IL `ldloca`
+* Exemplificação de `ldloca` e `initobj`
+* Sendo Point uma _struct_ então a chamada a `new Point(8, 9)` NÃO gera `initobj`, mas apenas a chamada ao construtor.
+* Uma _struct_ não pode definir um construtor sem parametros, apenas **com** parâmetros.
+
 
 
 ## <a name="aula-YYY">Aula YYY - Tipos em _runtime_ (Cap 4.1 Essential .Net)</a>
