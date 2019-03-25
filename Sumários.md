@@ -11,6 +11,9 @@
 * _14-03-2019_ - Aula 11 - Laboratório - dúvidas do Trabalho 1
 * _14-03-2019_ - Aula 12 - Laboratório - dúvidas do Trabalho 1
 * _18-03-2019_ - [Aula 13 - Tipos Valor vs Referência](#aula-13)
+* _21-03-2019_ - Aula 14 - Laboratório - dúvidas do Trabalho 1
+* _21-03-2019_ - Aula 15 - Laboratório - dúvidas do Trabalho 1
+* _15-03-2019_ - [Aula 16 - Exercícios de Reflexão e Custom Attributes](#aula-16)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -195,6 +198,10 @@ _25-02-2019_
 * Uma _struct_ não pode definir um construtor sem parametros, apenas **com** parâmetros.
 
 
+## <a name="aula-16">Aula 16 - Exercícios de Reflexão e Custom Attributes
+
+* [Exercício 1](https://github.com/isel-leic-ave/ave-2018-19-sem2-i41d/blob/master/aula16-Exercicios/Ex01.pdf)
+<!-- * [Exercício 2](https://github.com/isel-leic-ave/ave-2018-19-sem2-i41d/blob/master/aula16-Exercicios/Ex02.pdf) -->
 
 ## <a name="aula-YYY">Aula YYY - Tipos em _runtime_ (Cap 4.1 Essential .Net)</a>
 
