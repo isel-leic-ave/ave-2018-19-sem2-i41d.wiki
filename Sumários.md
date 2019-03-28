@@ -13,7 +13,9 @@
 * _18-03-2019_ - [Aula 13 - Tipos Valor vs Referência](#aula-13)
 * _21-03-2019_ - Aula 14 - Laboratório - dúvidas do Trabalho 1
 * _21-03-2019_ - Aula 15 - Laboratório - dúvidas do Trabalho 1
-* _15-03-2019_ - [Aula 16 - Exercícios de Reflexão e Custom Attributes](#aula-16)
+* _26-03-2019_ - [Aula 16 - Exercícios de Reflexão e Custom Attributes](#aula-16)
+* _28-03-2019_ - [Aula 17 - Tipos em runtime e Boxing (Cap 4.1, 5.1 a 5.5)](#aula-17)
+* _28-03-2019_ - [Aula 18 - Chamada a Métodos (Cap 6.1 e 6.2)](#aula-18)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -198,14 +200,44 @@ _25-02-2019_
 * Uma _struct_ não pode definir um construtor sem parametros, apenas **com** parâmetros.
 
 
-## <a name="aula-16">Aula 16 - Exercícios de Reflexão e Custom Attributes
+## <a name="aula-16">Aula 16 - Exercícios de Reflexão e Custom Attributes</a>
 
 * [Exercício 1](https://github.com/isel-leic-ave/ave-2018-19-sem2-i41d/blob/master/aula16-Exercicios/Ex01.pdf)
-<!-- * [Exercício 2](https://github.com/isel-leic-ave/ave-2018-19-sem2-i41d/blob/master/aula16-Exercicios/Ex02.pdf) -->
+* [Exercício 2](https://github.com/isel-leic-ave/ave-2018-19-sem2-i41d/blob/master/aula16-Exercicios/Ex02.pdf)
 
-## <a name="aula-YYY">Aula YYY - Tipos em _runtime_ (Cap 4.1 Essential .Net)</a>
+## <a name="aula-17">Aula 17 - Tipos em runtime e Boxing (Cap 4.1, 5.1 a 5.5)</a>
 
+______________________________________________________________
+Tipos em runtime (Cap 4.1 Essential .Net)
+______________________________________________________________
 
-* _Layout_ dos objectos;
-* Cabeçalho: `sync#` e `htype` (_Type Handle_)
-* Estrutura com informação de tipo -- `COREINFO_CLASS_STRUCT`
+* Tipos de conversão entre tipos: **_casting_ e coerção**
+* _casting_ **implicito** vs **explicito** e análise do codigo IL
+* Detalhe do operador IL `castclass`:
+  * recebe dois parâmetros: referência no topo do stack + token do tipo destino da conversão.
+  * em caso de sucesso deixa a referência no topo do stack
+  * em caso de insucesso dá excepção.
+* operadores Csharp `as`
+* operadores IL `isinst`
+* operadores Csharp `is`
+* `dr["Region"] is DBNull ? null : (string)dr["Region"]` `->` isinst + castclass `<=>` `dr["Region"] as String;` ++ eficiente , so tem isinst
+
+***
+
+* Conversão entre Tipos Referencia e Valor -- **boxing** e **unboxing**.
+* _Overhead_ da operação de _boxing_:
+   1. Alocação de memória;
+   2. Inicialização do header do objecto;
+   3. Cópia do valor para o _heap_;
+   * ... e futura libertação de memória pelo Garbage Collector
+* Detalhe da operação de _unboxing_
+
+## <a name="aula-18">Aula 18 - Chamada a Métodos (Cap 6.1 e 6.2)</a>
+
+* Tipo `System.Object` - métodos de instância virtuais (`ToString`, `Equals`, `GetHashCode` e `Finalize`) e não virtuais (`GetType`);
+* Tabela de métodos  e COREINFO\_CLASS\_STRUCT
+* Evidenciar o `this` como o 1º argumento passado a um método de instância
+* Detalhe do código _assembly_ gerado para **despacho estático** (endereço do método) e **despacho dinâmico** (baseado em **offset do método**)
+* Métodos de instância requerem uma referência para a instância chamada -- **target**;
+* Abordagem do compilador do C# na geração de `call` ou `callvirt` -- este último sempre usado para métodos de instância para verificar se o _target_ é diferente de `null`.
+* Demonstração da verificação feita por `callvirt`.
