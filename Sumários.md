@@ -16,6 +16,7 @@
 * _26-03-2019_ - [Aula 16 - Exercícios de Reflexão e Custom Attributes](#aula-16)
 * _28-03-2019_ - [Aula 17 - Tipos em runtime e Boxing (Cap 4.1, 5.1 a 5.5)](#aula-17)
 * _28-03-2019_ - [Aula 18 - Chamada a Métodos (Cap 6.1 e 6.2)](#aula-18)
+* _01-04-2019_ - [Aula 19 - System.Reflection.Emit](#aula-19)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -241,3 +242,25 @@ ______________________________________________________________
 * Métodos de instância requerem uma referência para a instância chamada -- **target**;
 * Abordagem do compilador do C# na geração de `call` ou `callvirt` -- este último sempre usado para métodos de instância para verificar se o _target_ é diferente de `null`.
 * Demonstração da verificação feita por `callvirt`.
+
+
+## <a name="aula-19">Aula 19 - System.Reflection.Emit</a>
+
+* Modelo de objectos de `System.Reflection.Emit`
+   *  `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e
+      `ILGenerator`
+* Implementação de um exemplo de geração dinâmica de uma class conforme
+  [AssemblyBuilder](https://msdn.microsoft.com/en-us/library/system.reflection.emit.assemblybuilder)
+
+***
+
+* Implementação do _logger_ versão 4  `Logger-v4-dynamic.cs` que elimina o uso de reflexão na leitura de valores das propriedades `=>` substitui `Getter` por implementação dinâmica de `IGetter`.
+* Implementar um exemplo de um `GetterStudentNr` que estende `IGetter` como guião do código IL a gerar.
+* Abordagem: 
+   1. Princípio do uso de Emit: “_Usar Reflexão para gerar IL_” e "**NÃO**
+      _gerar IL que faz Reflexão_”.
+   2. Implementar uma classe em C\# hard-coded à imagem do código que se quer
+      gerar dinamicamente. Compilar e usar esse IL como base. E.g.
+      `GetterStudentNr`, `GetterPointX`, ou outro.
+   3. Usar ferramenta `PEVerify.exe` para validar a conformidade dos componentes
+      gerados.

@@ -73,7 +73,11 @@ o conteúdo dos seus elementos.
 
 ## <a name="tpc-08">TPC 08</a> ##
 
-.........
+Implemente o método `BuildGetter(Type klass, PropertyInfo prop)` de
+`Logger-v4-dynamic.cs` que constrói dinamicamente uma implementação de `IGetter`
+para um tipo de objecto `klass` com uma propriedade `prop`.
+Deve basear-se no código IL equivalente do exemplo `GetterStudentNr` generalizando para 
+qualquer classe representada por `Type` e uma propriedade `PropertyInfo`.
 
 ## <a name="tpc-09">TPC 09</a> ##
 
