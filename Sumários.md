@@ -265,5 +265,9 @@ ______________________________________________________________
    3. Usar ferramenta `PEVerify.exe` para validar a conformidade dos componentes
       gerados.
 
-<img src="logger-v3.png" width="450px">
-<img src="logger-v4-dynamic.png" width="450px">
+<a href="https://raw.githubusercontent.com/wiki/isel-leic-ave/ave-2018-19-sem2-i41d/logger-v3.png" target="_blank">
+   <img src="logger-v3.png" width="550px">
+</a>
+<a href="https://raw.githubusercontent.com/wiki/isel-leic-ave/ave-2018-19-sem2-i41d/logger-v4-dynamic.png" target="_blank">
+   <img src="logger-v4-dynamic.png" width="450px">
+</a>
