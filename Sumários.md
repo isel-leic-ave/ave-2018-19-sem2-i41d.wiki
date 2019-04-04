@@ -264,3 +264,6 @@ ______________________________________________________________
       `GetterStudentNr`, `GetterPointX`, ou outro.
    3. Usar ferramenta `PEVerify.exe` para validar a conformidade dos componentes
       gerados.
+
+<img src="logger-v3.png" width="450px">
+<img src="logger-v4-dynamic.png" width="450px">
