@@ -269,5 +269,5 @@ ______________________________________________________________
    <img src="logger-v3.png" width="550px">
 </a>
 <a href="https://raw.githubusercontent.com/wiki/isel-leic-ave/ave-2018-19-sem2-i41d/logger-v4-dynamic.png" target="_blank">
-   <img src="logger-v4-dynamic.png" width="450px">
+   <img src="logger-v4-dynamic.png" width="550px">
 </a>
