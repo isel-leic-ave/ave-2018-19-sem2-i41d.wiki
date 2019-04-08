@@ -278,6 +278,16 @@ ______________________________________________________________
 
 ## <a name="aula-22">Aula 22 - `new` vs `override` (6.2)</a>
 
+
+* Revisão da tradução de `call` e `callvirt` em despacho estático (DE) ou dinâmico (DD):
+
+
+| |`static`|instância|`virtual`|
+|----|----|----|----|
+| `call` | DE | DE (struct) | DE (base)|
+| `callvirt` | -- | DE | DD|
+
+
 * Demonstração da chamada a um método da base virtual com a instrução
   `callvirt`, resultando num ciclo infinito.
 
