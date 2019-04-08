@@ -17,6 +17,9 @@
 * _28-03-2019_ - [Aula 17 - Tipos em runtime e Boxing (Cap 4.1, 5.1 a 5.5)](#aula-17)
 * _28-03-2019_ - [Aula 18 - Chamada a Métodos (Cap 6.1 e 6.2)](#aula-18)
 * _01-04-2019_ - [Aula 19 - System.Reflection.Emit](#aula-19)
+* _04-04-2019_ - Aula 20 - Laboratório - dúvidas do Trabalho 2
+* _04-04-2019_ - Aula 21 - Laboratório - dúvidas do Trabalho 2
+* _08-04-2019_ - [Aula 22 - `new` vs `override` (6.2)](#aula-22)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -271,3 +274,18 @@ ______________________________________________________________
 <a href="https://raw.githubusercontent.com/wiki/isel-leic-ave/ave-2018-19-sem2-i41d/logger-v4-dynamic.png" target="_blank">
    <img src="logger-v4-dynamic.png" width="550px">
 </a>
+
+
+## <a name="aula-22">Aula 22 - `new` vs `override` (6.2)</a>
+
+* Demonstração da chamada a um método da base virtual com a instrução
+  `callvirt`, resultando num ciclo infinito.
+
+***
+
+* Atributos de métodos: `virtual`, `new` e `override`
+* Exemplos do resultado do _layout_ da tabela de métodos com a utilização dos
+  atributos anteriores
+* Estudo de casos de **redifinição** (`override`) ou "**esconder**" (`new`) de
+  métodos => efeitos no layout da tabela de métodos e resultado na chamada a
+  esses métodos.
