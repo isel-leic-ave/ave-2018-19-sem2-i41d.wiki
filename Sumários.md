@@ -20,6 +20,12 @@
 * _04-04-2019_ - Aula 20 - Laboratório - dúvidas do Trabalho 2
 * _04-04-2019_ - Aula 21 - Laboratório - dúvidas do Trabalho 2
 * _08-04-2019_ - [Aula 22 - `new` vs `override` (6.2)](#aula-22)
+* _11-04-2019_ - Aula 23 - Laboratório - dúvidas do Trabalho 2
+* _11-04-2019_ - Aula 24 - Laboratório - dúvidas do Trabalho 2
+* _15-04-2019_ - Aula 25 - Laboratório - dúvidas do Trabalho 2
+* _18-04-2019_ - Interrupção lectiva (Páscoa)
+* _22-04-2019_ - Interrupção lectiva (Páscoa)
+* _29-04-2019_ - [Aula 26 - Sequences](#aula-26)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -278,9 +284,7 @@ ______________________________________________________________
 
 ## <a name="aula-22">Aula 22 - `new` vs `override` (6.2)</a>
 
-
 * Revisão da tradução de `call` e `callvirt` em despacho estático (DE) ou dinâmico (DD):
-
 
 | |`static`|instância|`virtual`|
 |----|----|----|----|
@@ -299,3 +303,31 @@ ______________________________________________________________
 * Estudo de casos de **redifinição** (`override`) ou "**esconder**" (`new`) de
   métodos => efeitos no layout da tabela de métodos e resultado na chamada a
   esses métodos.
+
+## <a name="aula-26">Aula 26 - Sequences</a>
+
+* Introdução ao conceito de **Sequência**, e.g. `[]`, `IList`, `IEnumerable`, ..
+* Implementação de funções utilitárias sobre sequências: _convert_ e _filter_ 
+* Características de uma sequência: 
+  1. _Traverse_ (e.g. `MoveNext()`) + _Access_ (e.g. `Current`)
+  2. Operações: 
+     * Intermédias, e.g. `map()`, `filter()`, `limit()`: `Seq -> Seq`
+     * Terminais, e.g. `first()`, `max()`: `Seq -> R | void` 
+  3. _Lazy_ --  elementos computados _on demand_
+
+***
+
+* **Exercício**: Dado um `IEnumerable` com as linhas de um ficheiro, listar o primeiro nome de todos os alunos com número superior a 42000 e primeira letra `J`.
+* **Versão 1**: implementar as funções `ConvertToStudents`, `ConvertToName`, `FilterNameStartsWith` e `FilterWithNumberGreaterThan`.
+* **Versão 2**: eliminar a dependência do modelo de domínio criando um único conversor e uma única filtragem:
+    * `IEnumerable Convert(IEnumerable src, Function func)`
+    * `IEnumerable Filter(IEnumerable src, Predicate test)`
+
+Definição das interfaces `Function` e `Predicate`: 
+
+    public interface Predicate {
+        bool Invoke(object item);
+    }
+    public interface Function {
+        object Invoke(object item);
+    }
