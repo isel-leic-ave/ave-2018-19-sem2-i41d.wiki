@@ -81,4 +81,5 @@ qualquer classe representada por `Type` e uma propriedade `PropertyInfo`.
 
 ## <a name="tpc-09">TPC 09</a> ##
 
-.........
+Implementar a operação `Distinct` de forma _lazy_ em `Queries4-lazy.cs`.
+

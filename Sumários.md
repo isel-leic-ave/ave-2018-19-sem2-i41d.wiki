@@ -26,6 +26,8 @@
 * _18-04-2019_ - Interrupção lectiva (Páscoa)
 * _22-04-2019_ - Interrupção lectiva (Páscoa)
 * _29-04-2019_ - [Aula 26 - Sequences](#aula-26)
+* _02-05-2019_ - [Aula 27 - Sequences -- expressões lambda e delegates](#aula-27)
+* _02-05-2019_ - [Aula 28 - Sequences -- _Lazy_](#aula-28)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -331,3 +333,32 @@ Definição das interfaces `Function` e `Predicate`:
     public interface Function {
         object Invoke(object item);
     }
+
+## <a name="aula-27">Aula 27 - Sequences -- expressões lambda e delegates](#aula-27)</a>
+
+* **Versão 3**: Usar **delegate** em vez de _interface_ para definição de `Function` e `Predicate`.
+
+***
+
+* Introdução às **Expressões Lambda** como representação de **métodos anónimos**:
+   * resulta na criação de um novo método com um nome atribuído pelo compilador (**método anónimo**)
+* A utilização de **expressões lambda** evidencia a **parametrização de comportamento** onde é visível a passagem explícita de **código por parâmetro**:
+
+`Filter(..., item => ((Student) item).nr > 41000 ))`
+
+* Separação entre **lógica de iteração** e **lógica do predicado**;
+* Expressão Lambda = **expressão** que representa uma **implementação concisa** de um **método anónimo**.
+* **Sintaxe** das Expressões Lambda
+* **Inferência** dos parâmetros de tipo da Expressão Lambda
+
+## <a name="aula-28">Aula 28 - Sequences -- _Lazy_](#aula-28)</a>
+
+* Distinção entre processamento _Eager_ e _Lazy_
+* _Lazy_ `=>` _on-demand processing_
+* _Lazy_ `=>` a execução de operações intermédias não processa a sequência.
+* Detalhe de `IEnumerable` e `IEnumerator`
+* **Versão 4**: Implementação _Lazy_ para `Converter` e `Filter`
+* Análise da intercalação da execução das operações na versão _Lazy_
+* Implementação de uma operação `Take()`
+* Análise do número total de operações executadas.
+
