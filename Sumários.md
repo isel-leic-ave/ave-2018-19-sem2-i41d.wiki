@@ -334,7 +334,7 @@ Definição das interfaces `Function` e `Predicate`:
         object Invoke(object item);
     }
 
-## <a name="aula-27">Aula 27 - Sequences -- expressões lambda e delegates(#aula-27)</a>
+## <a name="aula-27">Aula 27 - Sequences -- expressões lambda e delegates</a>
 
 * **Versão 3**: Usar **delegate** em vez de _interface_ para definição de `Function` e `Predicate`.
 
@@ -351,7 +351,7 @@ Definição das interfaces `Function` e `Predicate`:
 * **Sintaxe** das Expressões Lambda
 * **Inferência** dos parâmetros de tipo da Expressão Lambda
 
-## <a name="aula-28">Aula 28 - Sequences -- _Lazy_(#aula-28)</a>
+## <a name="aula-28">Aula 28 - Sequences -- _Lazy_</a>
 
 * Distinção entre processamento _Eager_ e _Lazy_
 * _Lazy_ `=>` _on-demand processing_
