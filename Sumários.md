@@ -28,6 +28,7 @@
 * _29-04-2019_ - [Aula 26 - Sequences](#aula-26)
 * _02-05-2019_ - [Aula 27 - Sequences -- expressões lambda e delegates](#aula-27)
 * _02-05-2019_ - [Aula 28 - Sequences -- _Lazy_](#aula-28)
+* _06-05-2019_ - [Aula 29 - Sequences -- _Generics_](#aula-29)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -361,4 +362,23 @@ Definição das interfaces `Function` e `Predicate`:
 * Análise da intercalação da execução das operações na versão _Lazy_
 * Implementação de uma operação `Take()`
 * Análise do número total de operações executadas.
+
+## <a name="aula-28">Aula 29 - Sequences -- _Generics_</a>
+
+* Genéricos:
+   * Classes genéricas – classes com parâmetros de tipo
+   * Métodos genéricos – métodos com **parâmetros de tipo**.
+* Inferência dos **argumentos de tipo** a partir dos parâmetros actuais.
+* Abordagens **diferentes** nos genéricos: 
+   * Java: `A<Object>` `<=>` `A`
+   * .Net: `A<Object>` `!=` `A` `--->` Tipos diferentes e **incompatíveis**;
+      * _workaround_ fazer `A<T>` `----|>` `A`, ou seja `class A<T> : A {…}`
+
+***
+      
+* Definição dos métodos genéricos: `Convert<T, R>()` e `Filter<T>()`
+* _Delegates_: `Function<T,R>` e `Predicate<T>`
+* Aplicação de EIMI na implementação de `IEnumerable<T>` e `IEnumerator<T>`
+* EIMI - _Explicit Interface Method Implementations_
+* Mais valias na utilização de EIMI em casos de definição dos métodos como privados.
 
