@@ -83,3 +83,6 @@ qualquer classe representada por `Type` e uma propriedade `PropertyInfo`.
 
 Implementar a operação `Distinct` de forma _lazy_ em `Queries4-lazy.cs`.
 
+## <a name="tpc-09">TPC 10</a> ##
+
+Com base na implementação de `Distinct` de  `Queries4-lazy.cs` faça a implementação genérica em `Queries5-generics.cs`
