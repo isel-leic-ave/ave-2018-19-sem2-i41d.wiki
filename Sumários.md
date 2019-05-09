@@ -29,6 +29,8 @@
 * _02-05-2019_ - [Aula 27 - Sequences -- expressões lambda e delegates](#aula-27)
 * _02-05-2019_ - [Aula 28 - Sequences -- _Lazy_](#aula-28)
 * _06-05-2019_ - [Aula 29 - Sequences -- _Generics_](#aula-29)
+Aula 30 - yield and generators
+Aula 31 - Extension Methods and Linq
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -363,7 +365,7 @@ Definição das interfaces `Function` e `Predicate`:
 * Implementação de uma operação `Take()`
 * Análise do número total de operações executadas.
 
-## <a name="aula-28">Aula 29 - Sequences -- _Generics_</a>
+## <a name="aula-29">Aula 29 - Sequences -- _Generics_</a>
 
 * Genéricos:
    * Classes genéricas – classes com parâmetros de tipo
@@ -382,3 +384,21 @@ Definição das interfaces `Function` e `Predicate`:
 * EIMI - _Explicit Interface Method Implementations_
 * Mais valias na utilização de EIMI em casos de definição dos métodos como privados.
 
+## <a name="aula-30">Aula 30 - yield and generators</a>
+
+* Resolução do TPC
+* **Exercício**: Implementar `IEnumerable<T> generate<T>(Func<T> generator)`
+* Exemplo:
+```csharp
+int n = 0;
+generate(() => n++); // 0, 1, 2, 3, ...
+```
+* Sequências Inifinitas
+***
+* instrução `yield`
+
+## <a name="aula-31">Aula 31 - Extension Methods and Linq</a>
+
+* Vantagens de uma **API fluente** na legibilidade
+* _Extension Methods_ `=>` **não usar nos tipos de nossa autoria**.
+* Métodos utilitários de `System.Linq`
