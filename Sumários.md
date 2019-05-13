@@ -402,3 +402,21 @@ generate(() => n++); // 0, 1, 2, 3, ...
 * Vantagens de uma **API fluente** na legibilidade
 * _Extension Methods_ `=>` **não usar nos tipos de nossa autoria**.
 * Métodos utilitários de `System.Linq`
+
+## <a name="aula-32">Aula 32 - Delegates (Cap 6.5 do Essential .Net)</a>
+
+* Análise do código resultante da compilação da **definição** e **utilização**
+  de um _delegate_
+* Uma instância de um _delegate_ contém internamente um ponteiro para uma
+  função.
+* _Delegate_ como uma forma _type safe_ de usar um ponteiro para uma função.
+* O método encapsulado num _delegate_ pode ser chamado indirectamente através
+  desse _delegate_. E.g. seja `Function f` então podemos fazer `f.Invoke(n)`. 
+* Em C\# escrever `f.Invoke(n)` é equivalente a `f(n)`
+* Campos `_methodPtr` e `_target` herdados da classe `Delegate`
+* Instrução IL `ldftn`
+* Construtor de um tipo _delegate_ recebe os dois parâmetros que inicializarão
+  os campos anteriores:
+  * `new Function(App.Foo);` `<=>` `App.Foo`
+* Diferença de instanciar um tipo _delegate_ para um método estático ou de
+  instância.
