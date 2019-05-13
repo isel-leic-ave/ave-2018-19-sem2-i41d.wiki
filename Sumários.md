@@ -29,8 +29,9 @@
 * _02-05-2019_ - [Aula 27 - Sequences -- expressões lambda e delegates](#aula-27)
 * _02-05-2019_ - [Aula 28 - Sequences -- _Lazy_](#aula-28)
 * _06-05-2019_ - [Aula 29 - Sequences -- _Generics_](#aula-29)
-Aula 30 - yield and generators
-Aula 31 - Extension Methods and Linq
+* _09-05-2019_ - [Aula 30 - yield and generators](#aula-30)
+* _09-05-2019_ - [Aula 31 - Extension Methods and Linq](#aula-31)
+* _13-05-2019_ - [Aula 32 - Delegates (Cap 6.5 do Essential .Net)](#aula-32)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
