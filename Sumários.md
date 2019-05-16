@@ -32,6 +32,8 @@
 * _09-05-2019_ - [Aula 30 - yield and generators](#aula-30)
 * _09-05-2019_ - [Aula 31 - Extension Methods and Linq](#aula-31)
 * _13-05-2019_ - [Aula 32 - Delegates (Cap 6.5 do Essential .Net)](#aula-32)
+* _16-05-2019_ - [Aula 33 - Laboratório - dúvidas do Trabalho 3](#aula-33)
+* _16-05-2019_ - Aula 34 - Laboratório - dúvidas do Trabalho 3
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -421,3 +423,9 @@ generate(() => n++); // 0, 1, 2, 3, ...
   * `new Function(App.Foo);` `<=>` `App.Foo`
 * Diferença de instanciar um tipo _delegate_ para um método estático ou de
   instância.
+
+## <a name="aula-33">Aula 33 - Laboratório - dúvidas do Trabalho 3</a>
+
+<a href="https://raw.githubusercontent.com/wiki/isel-leic-ave/ave-2018-19-sem2-i41d/csv-parser.png" target="_blank">
+   <img src="csv-parser.png" width="700px">
+</a>
