@@ -34,6 +34,9 @@
 * _13-05-2019_ - [Aula 32 - Delegates (Cap 6.5 do Essential .Net)](#aula-32)
 * _16-05-2019_ - [Aula 33 - Laboratório - dúvidas do Trabalho 3](#aula-33)
 * _16-05-2019_ - Aula 34 - Laboratório - dúvidas do Trabalho 3
+* _20-05-2019_ - Aula 35 - Exercícios: reflexão, interfaces e delegates
+* _23-05-2019_ - Aula 36 - Laboratório - dúvidas do Trabalho 3
+* _23-05-2019_ - Aula 37 - Laboratório - dúvidas do Trabalho 3
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
