@@ -34,9 +34,10 @@
 * _13-05-2019_ - [Aula 32 - Delegates (Cap 6.5 do Essential .Net)](#aula-32)
 * _16-05-2019_ - [Aula 33 - Laboratório - dúvidas do Trabalho 3](#aula-33)
 * _16-05-2019_ - Aula 34 - Laboratório - dúvidas do Trabalho 3
-* _20-05-2019_ - Aula 35 - Exercícios: reflexão, interfaces e delegates
+* _20-05-2019_ - [Aula 35 - Exercícios: reflexão, interfaces e delegates](#aula-35)
 * _23-05-2019_ - Aula 36 - Laboratório - dúvidas do Trabalho 3
 * _23-05-2019_ - Aula 37 - Laboratório - dúvidas do Trabalho 3
+* _27-05-2019_ - [Aula 38 - GC (Cap 21 do livro CLR via C# 4th edition)](#aula-38)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -432,3 +433,60 @@ generate(() => n++); // 0, 1, 2, 3, ...
 <a href="https://raw.githubusercontent.com/wiki/isel-leic-ave/ave-2018-19-sem2-i41d/csv-parser.png" target="_blank">
    <img src="csv-parser.png" width="700px">
 </a>
+
+## <a name="aula-35">Aula 35 - Exercícios: reflexão, interfaces e delegates</a>
+
+Pretende-se desenvolver uma biblioteca para definição e validação de regras
+sobre propriedades de objectos. Uma regra é representada pela interface
+`IValidation { bool Validate(object obj); }` (exemplos de implementações desta
+interface: `Above18`, `NotNull`).
+
+Uma instância de `Validator<T>` representa validadores para uma entidade de
+domínio de tipo `T`, aos quais é possível acrescentar regras de validação para
+determinadas propriedade (identificada pelo seu nome),  tal como apresentado no
+exemplo seguinte:
+```csharp
+    class Student {
+      public int Age;
+      public String Name;
+    } 
+    Student s = new Student(); s.Age = 20; s.Name = "Anacleto";
+    Validator<Student> validator = new Validator<Student>()
+                    .AddValidation("Age", new Above18())
+                    .AddValidation("Name", new NotNull());
+    validator.Validate(s);
+```
+1. [1] Implemente a classe `Above18`, que retorna `true` se o valor recebido por
+parâmetro for superior a 18, ou `false` caso contrário.
+1. [2] Implemente a classe `Validator<T>` tendo em conta que o método `Validate`
+lança a exceção `ValidationException`, se falhar alguma das regras. 
+1. [2] Sem alterar o código escrito anteriormente, acrescente o necessário para
+que seja suportada a adição de regras na forma de delegates do tipo `Func<W,
+bool>`, conforme demonstra o exemplo seguinte. Se a propriedade indicada não for
+do tipo W, então é lançada a exceção `TypeMismatchException`.
+1. [2] Adicione o necessário e modifique apenas o método `AddValidation(string
+name, IValidation val)` de modo a que sobre a mesma propriedade possam ser
+adicionados vários validadores.
+
+***
+
+TPC: Realizar o [Exercício 2](https://github.com/isel-leic-ave/ave-2018-19-sem2-i41d/raw/master/aula35-exercicio-interfaces-e-delegates/Exercicio2.pdf)
+
+## <a name="aula-38">Aula 38 - GC (Cap 21 do livro CLR via C# 4th edition)</a>
+
+* Problemas na gestão de memória _manual_ (e.g. com `malloc()` e `free()`): _memmory leaks_ e _object corruption_
+* Desvantagens: _lookup_ no malloc, Aumento do espaço de endereçamento + fragmentação.
+* Gestão automática de memória. VANTAGENS:
+   * SEM fragmentação;
+   * RAPIDEZ na alocação de memória.
+   * Working Set vai ser mais pequeno 
+   * !!!! custo na libertação de memória.
+* Algoritmo de GC baseado em **gerações** e **compactação**.
+* **Root references**;
+* classe `GC` e conjunto de métodos para controlo do Garbage Collector:
+  * `GC::GetGeneration(object)`
+  * `GC::Collect()`
+  * `GC::Collect(int gen)` -- até à geração `gen`
+  * `GC::GetTotalMemory(bool forceFullCollection)`
+
+
