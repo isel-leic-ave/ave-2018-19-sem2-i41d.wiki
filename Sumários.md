@@ -38,6 +38,9 @@
 * _23-05-2019_ - Aula 36 - Laboratório - dúvidas do Trabalho 3
 * _23-05-2019_ - Aula 37 - Laboratório - dúvidas do Trabalho 3
 * _27-05-2019_ - [Aula 38 - GC (Cap 21 do livro CLR via C# 4th edition)](#aula-38)
+* _30-05-2019_ - Aula 39 - Laboratório - dúvidas do Trabalho 3
+* _30-05-2019_ - Aula 10 - Laboratório - dúvidas do Trabalho 3
+* _03-06-2019_ - [Aula 41 - Finalize (Cap 21 do livro CLR via C# 4th edition)](#aula-41)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -489,4 +492,13 @@ TPC: Realizar o [Exercício 2](https://github.com/isel-leic-ave/ave-2018-19-sem2
   * `GC::Collect(int gen)` -- até à geração `gen`
   * `GC::GetTotalMemory(bool forceFullCollection)`
 
+## <a name="aula-41">Aula 41 - Finalize (Cap 21 do livro CLR via C# 4th edition)</a>
+
+* Tipos que representam (wrappers) para recursos nativos, tais como: ficheiros, sockets, etc, **requerem libertação dos handles para esses recursos**.
+* Método `Finalize`.
+* Detalhes do processo de Finalização de objectos:
+    * _Finalization List_  e _Freachable list_
+* `GC.WaitForPendingFinalizers`
+* Interface `IDisposable` e método `Dispose()`. Analogia com a interface `Autocloseable` do Java
+* Idioma com utilização do `using` do Csharp. Seu equivalente no Java com _try-with-resources_	
 
