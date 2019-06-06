@@ -41,6 +41,8 @@
 * _30-05-2019_ - Aula 39 - Laboratório - dúvidas do Trabalho 3
 * _30-05-2019_ - Aula 10 - Laboratório - dúvidas do Trabalho 3
 * _03-06-2019_ - [Aula 41 - Finalize (Cap 21 do livro CLR via C# 4th edition)](#aula-41)
+* _06-06-2019_ - Aula 42 - **Exercícios**: Sistema de Tipos, Genéricos, _Delegates Internals_ e IL
+* _06-06-2019_ - Aula 43 - **Exercícios**: IL, `yield` e sequências _lazy_
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
